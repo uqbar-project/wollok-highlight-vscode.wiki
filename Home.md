@@ -5,7 +5,6 @@ These are recommended links for starting
 - [Visual Studio Code - Syntax Highlight Guide](https://code.visualstudio.com/api/language-extensions/syntax-highlight-guide)
 - [Writing a TextMate Grammar - Lessons I learned](https://www.apeth.com/nonblog/stories/textmatebundle.html)
 
-## Adding badges
+Links to this wiki
 
-- 
-- [Marketplace](https://vsmarketplacebadge.apphb.com/)
+- [Adding badges](https://github.com/uqbar-project/wollok-highlight-vscode/wiki/Adding-badges)
