@@ -1,0 +1,1 @@
+Please refer to [VSC CI Documentation page](https://code.visualstudio.com/api/working-with-extensions/continuous-integration)
