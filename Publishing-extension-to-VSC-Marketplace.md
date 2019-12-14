@@ -20,23 +20,24 @@ This will generate a `.vsix` file that you can install in your Visual Studio Cod
 
 ### Publishing
 
-```bash
-vsce login # or vsce create-publisher
-vsce publish minor # this will create a new tag in git repository
-```
+We created a publisher named **uqbar** in VSC Marketplace:
 
-## Troubleshooting
+https://marketplace.visualstudio.com/manage/publishers/uqbar
 
-### Access Denied while publishing
+Your Azure DevOps account should be a member associated with this publisher (apparently, the best way is to have an outlook account, or you'll get an [invalid domain error](https://stackoverflow.com/questions/56032912/vs-marketplace-add-member-displayes-invalid-domain-error))
+
+Assure `package.json` has the correct version and run
 
 ```bash
 vsce publish
-Personal Access Token for publisher 'uqbar': *********************
-
-ERROR  Access Denied: Fernando Dodino needs the following permission(s)
-on the resource /uqbar to perform this action: View user permissions on a resource
 ```
 
-Please refer to [this StackOverflow article](https://stackoverflow.com/questions/53991377/why-every-time-i-try-to-enter-my-publisher-name-my-npm-says-i-need-to-view-user)
+or you can upgrade major, minor or patch version by running
 
+```bash
+vsce publish minor
+```
 
+which will change `package.json` file automatically. Publishing requires using a PAT (Personal Access Token) from a certain user **which should be member of uqbar publisher in VSC Marketplace**, otherwise you'll get a 403 error message.
+
+More information could be found [here](https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-publishing-a-visual-studio-extension?view=vs-2017)
