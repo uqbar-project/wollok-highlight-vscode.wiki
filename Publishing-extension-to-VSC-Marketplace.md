@@ -1,6 +1,6 @@
 ## Pre-requisites
 
-You must have an Azure DevOps account.
+You must have an Azure DevOps account with permission to Uqbar organization. If you haven't any permission, please send an email to fernando.dodino@gmail or nscarcella@gmail.com 
 
 ## Instructions
 
