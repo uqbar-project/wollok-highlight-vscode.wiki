@@ -11,6 +11,8 @@
 
 - Using `Fira Code` with Font Ligatures is not a must, but it has fancy arrows. Please see [this link explaining how to install it in VSC](https://medium.com/@qjli/daily-dev-tips-96-visual-studio-code-how-to-enable-this-new-sexy-fira-code-font-89bafbfa245f), and for [Linux SO](https://gist.github.com/nikhita/95f1314f14cf613e78106eb9b89059e1)
 
+![image](https://user-images.githubusercontent.com/4549002/70863462-37e28880-1f27-11ea-90aa-dc1d2c7fc80e.png)
+
 ## Settings
 
 ```json
