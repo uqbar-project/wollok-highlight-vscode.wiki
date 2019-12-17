@@ -2,7 +2,7 @@ We started using [Iro](https://medium.com/@model_train/creating-universal-syntax
 
 For the second iteration, we decided it was easier to play with VSC extensions directly, since the whole process could be a bit tedious (change iro file, see the changes in a Browser environment, copy textmate solution into this repository, build the extension locally, test it on VSC) and not-so-accurate as working directly with VSC. Besides, there won't be a lot of changes in grammar (just a few words), so we are working just from this repo now. 
 
-### Useful links
+## Useful links
 
 - [Visual Studio Code - Syntax Highlight Guide](https://code.visualstudio.com/api/language-extensions/syntax-highlight-guide)
 - [Building a VSC theme from scratch](https://medium.com/@caludio/how-to-write-a-visual-studio-code-color-theme-from-scratch-7ccb7e5da2aa)
