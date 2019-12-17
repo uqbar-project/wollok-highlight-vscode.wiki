@@ -4,7 +4,9 @@ For the second iteration, we decided it was easier to play with VSC extensions d
 
 ### Useful links
 
+- [Visual Studio Code - Syntax Highlight Guide](https://code.visualstudio.com/api/language-extensions/syntax-highlight-guide)
 - [Building a VSC theme from scratch](https://medium.com/@caludio/how-to-write-a-visual-studio-code-color-theme-from-scratch-7ccb7e5da2aa)
+- [Writing a TextMate Grammar - Lessons I learned](https://www.apeth.com/nonblog/stories/textmatebundle.html)
 - [TextMate manual](https://macromates.com/textmate/manual/)
 - [Regular Expressions Online](https://regexr.com/)
 
