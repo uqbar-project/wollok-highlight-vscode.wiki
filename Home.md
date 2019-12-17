@@ -7,4 +7,7 @@ These are recommended links for starting
 
 Links to this wiki
 
+- [Setting a Developing Environment](https://github.com/uqbar-project/wollok-highlight-vscode/wiki/Developing-Environment)
+- [Developing](https://github.com/uqbar-project/wollok-highlight-vscode/wiki/Developing)
 - [Adding badges](https://github.com/uqbar-project/wollok-highlight-vscode/wiki/Adding-badges)
+- [Publishing to VSC Marketplace]
