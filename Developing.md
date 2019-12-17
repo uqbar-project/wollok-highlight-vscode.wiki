@@ -14,7 +14,7 @@ For the second iteration, we decided it was easier to play with VSC extensions d
 
 If you want to test it locally, you have to install **vsce** component globally:
 
-```
+```bash
 npm install -g vsce  # assuming you already have Node installed
 ```
 
