@@ -12,7 +12,13 @@ For the second iteration, we decided it was easier to play with VSC extensions d
 
 ## Testing the extension locally
 
-If you want to test it locally, you can run
+If you want to test it locally, you have to install **vsce** component globally:
+
+```
+npm install -g vsce  # assuming you already have Node installed
+```
+
+Then you can run
 
 ```bash
 vsce package
