@@ -1,33 +1,36 @@
 ## Pre-requisites
 
-You must have an Azure DevOps account with permission to Uqbar organization. If you haven't any permission, please send an email to fernando.dodino@gmail or nscarcella@gmail.com 
+- You must have an Azure DevOps account with permission to Uqbar organization (if you don't have access, ask [dodain](fernando.dodino@gmail.com) or [elRasta](nahuel.palumbo@gmail.com))
+- Set a personal access token (see below)
+- You need to change the version in `package.json`
+- You need to add changes for the new version in `CHANGELOG.md`
+
+## Personal Access Token generation
+
+If you enter [Azure DevOps page](https://dev.azure.com/uqbar/_usersSettings/tokens) you can regenerate the Personal Access Token for Uqbar. Once you generate the token, copy and save it safely because you will no longer able to see it.
+
+![image](https://github.com/uqbar-project/wollok-lsp-ide/assets/4549002/5579ca1a-e939-4839-84a9-0569bb4b9260)
 
 ## Instructions
 
-Follow [this instructions](https://code.visualstudio.com/api/working-with-extensions/publishing-extension)
+Follow [this instructions](https://code.visualstudio.com/api/working-with-extensions/publishing-extension). TL;DR, run this command on the root folder of this project:
+
+```bash
+npm i -g @vscode/vsce
+vsce package
+```
 
 After packaging the *.vsix, you must publish it in VSC marketplace.
 
-### Publishing
+## Manually install a new version
 
-We created a publisher named **uqbar** in VSC Marketplace:
+If you want to publish a new version of an existing extension, 
 
-https://marketplace.visualstudio.com/manage/publishers/uqbar
+- click on `...` at the right of the extension opening a contextual menu
+- then click on `Update`,
+- attach VSIX file
+- click on Upload
 
-Your Azure DevOps account should be a member associated with this publisher (apparently, the best way is to have an outlook account, or you'll get an [invalid domain error](https://stackoverflow.com/questions/56032912/vs-marketplace-add-member-displayes-invalid-domain-error))
-
-Assure `package.json` has the correct version and run
-
-```bash
-vsce publish
-```
-
-or you can upgrade major, minor or patch version by running
-
-```bash
-vsce publish minor
-```
-
-which will change `package.json` file automatically. Publishing requires using a PAT (Personal Access Token) from a certain user **which should be member of uqbar publisher in VSC Marketplace**, otherwise you'll get a 403 error message.
+![publishMarketplace](https://github.com/uqbar-project/wollok-highlight-vscode/assets/4549002/36c14a0a-d2aa-4c2b-be3c-174247ccf24d)
 
 More information could be found [here](https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-publishing-a-visual-studio-extension?view=vs-2017)
