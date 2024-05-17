@@ -26,6 +26,7 @@ After packaging the *.vsix, you must publish it in VSC marketplace.
 
 If you want to publish a new version of an existing extension, 
 
+- Go to [Uqbar marketplace page](https://marketplace.visualstudio.com/manage/publishers/uqbar)
 - click on `...` at the right of the extension opening a contextual menu
 - then click on `Update`,
 - attach VSIX file
