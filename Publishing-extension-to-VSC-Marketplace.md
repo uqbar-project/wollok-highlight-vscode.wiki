@@ -32,6 +32,6 @@ If you want to publish a new version of an existing extension,
 - attach VSIX file
 - click on Upload
 
-![publishMarketplace](https://github.com/uqbar-project/wollok-highlight-vscode/assets/4549002/36c14a0a-d2aa-4c2b-be3c-174247ccf24d)
+![publishMarketplace2](https://github.com/uqbar-project/wollok-highlight-vscode/assets/4549002/22150c6d-309e-492d-af96-7384addaf8f2)
 
 More information could be found [here](https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-publishing-a-visual-studio-extension?view=vs-2017)
