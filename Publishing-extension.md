@@ -1,3 +1,5 @@
+# VSC Marketplace
+
 ## Pre-requisites
 
 - You must have an Azure DevOps account with permission to Uqbar organization (if you don't have access, ask [dodain](fernando.dodino@gmail.com) or [elRasta](nahuel.palumbo@gmail.com))
@@ -35,3 +37,9 @@ If you want to publish a new version of an existing extension,
 ![publishMarketplace2](https://github.com/uqbar-project/wollok-highlight-vscode/assets/4549002/22150c6d-309e-492d-af96-7384addaf8f2)
 
 More information could be found [here](https://docs.microsoft.com/en-us/visualstudio/extensibility/walkthrough-publishing-a-visual-studio-extension?view=vs-2017)
+
+# Open VSX
+
+We also publish .vsix file in https://open-vsx.org/extension/uqbar/wollok-highlight.
+
+In order to update the file, you can go to `uqbar` namespace in open-vsx. Follow instructions in [this page](https://github.com/EclipseFdn/open-vsx.org/wiki/Publishing-Extensions).
